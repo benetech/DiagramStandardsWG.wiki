@@ -1,0 +1,1 @@
+# DIAGRAM Standards WG Charter
