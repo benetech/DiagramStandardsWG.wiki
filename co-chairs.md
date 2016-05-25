@@ -7,8 +7,8 @@ As Chief Innovations Officer of the DAISY Consortium and President of the Intern
 Chief Operating Officer, DAISY Consortium.
 
 Mr. Singh heads strategy and operations in DAISY Consortium. He has more than 10 years of experience in development of technologies for accessible publishing & reading, and plays an important role in the development of the world wide inclusive publishing eco system. 
-Avneesh is an alumni of Harvard and Indian Institute of Management; has earned Executive MBA and Bachelors degree in computer engineering.
-Avneesh is a strategic leader and accessibility expert. He co-leads the accessibility group in EPUB 3.1 working group for enhancing the accessibility in the main stream e-publishing specifications, co-chairs the Accessibility Baseline Project for creating the industry wide specifications for defining the accessibility requirements for e-publications and developing the infrastructure for its implementation, co-chairs the transition to EPUB 3 working group for migrating the DAISY members & users to EPUB 3 eco system, manages DAISY Consortium’s projects portfolio, develops the workflows for producing components with enhanced accessibility like image descriptions, & heads the development of open source interactive production tools in the Consortium.
+Mr. Singh is an alumni of Harvard and Indian Institute of Management; has earned Executive MBA and Bachelors degree in computer engineering.
+Mr. Singh is a strategic leader and accessibility expert. He co-leads the accessibility group in EPUB 3.1 working group for enhancing the accessibility in the main stream e-publishing specifications, co-chairs the Accessibility Baseline Project for creating the industry wide specifications for defining the accessibility requirements for e-publications and developing the worldwide infrastructure for its implementation, and co-chairs the transition to EPUB 3 working group for migrating the DAISY members & users to EPUB 3 eco system.
+In addition to leading industry wide projects, he  manages DAISY Consortium’s projects portfolio, develops the workflows for producing components with enhanced accessibility like image descriptions, & heads the development of open source interactive production tools in the Consortium.
 
 # Markku Hakkinen
-
