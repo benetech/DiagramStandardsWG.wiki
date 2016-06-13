@@ -12,7 +12,7 @@ These goals address how we make it easier to create, use, discover and interact 
 * When Harmonizing with W3C Image guidelines the current work on WCAG Next will be important to participate in.
 * Update NCAM image metadata report so that the latest information is available for interested audiences.
 * Update and transition the DIAGRAM DTB Authoring and Reading Tools Guide (a.k.a. “Product Matrices”) with epubtest.org showing device and software support for accessible images, to ensure alignment with widely adopted mainstream resources and long-term sustainability
-* We must not focus primarily on visual accessibility and that we go beyond this and have an all inclusive accessibility for those who are not traditionally associated with print disabilities.
+* Expand the focus beyond the accessibility needs of print disabled, in the direction of all inclusive accessibility.
 * expand epubtest.org to include AT that provides alternative input methods; also tests with software used in the LD/dyslexic community.
 * Future proofing Diagrammer for new alternate content types to support a broad range of abilities.
  
